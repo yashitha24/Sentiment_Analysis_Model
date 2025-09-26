@@ -1,0 +1,2 @@
+sentiment_project/data/train_full_clean.csv filter=lfs diff=lfs merge=lfs -text
+trainingandtestdata/training.1600000.processed.noemoticon.csv filter=lfs diff=lfs merge=lfs -text
